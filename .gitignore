@@ -1,0 +1,56 @@
+# =====================================================================
+# .gitignore — Repository Skripsi FIDZ-PID Kemudi Retrofit
+# File/folder di bawah ini TIDAK akan ikut ter-upload ke GitHub.
+# =====================================================================
+
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.ipynb_checkpoints/
+
+# ---------- Editor / VS Code ----------
+.vscode/
+*.code-workspace
+
+# ---------- MATLAB ----------
+*.asv
+*.mex*
+slprj/
+*.slxc
+
+# ---------- Arduino / PlatformIO (hasil build) ----------
+.pio/
+build/
+
+# ---------- ROS 2 (hasil colcon build) ----------
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+*.db3
+*.mcap
+
+# ---------- Autodesk Inventor (unggah ekspor STEP/STL saja) ----------
+*.ipt
+*.iam
+*.idw
+*.ipj
+OldVersions/
+
+# ---------- Dokumen naskah & file sementara Office ----------
+~$*
+*.docx
+*.pptx
+
+# ---------- Media besar (unggah ke YouTube/Drive, tautkan di README) ----------
+*.mp4
+*.mov
+*.MOV
+*.avi
+
+# ---------- Sistem operasi ----------
+Thumbs.db
+desktop.ini
+.DS_Store
