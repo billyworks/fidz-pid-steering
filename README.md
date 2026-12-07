@@ -15,7 +15,7 @@ Repositori ini berisi firmware pengendali sudut kemudi (ESP32), node ROS 2 navig
 ## Struktur Repositori
 
 ```
-.
+
 ├── firmware/                  
 │   ├── control_pid_fidz/
 │   ├── control_pid_pure/
@@ -35,7 +35,7 @@ Repositori ini berisi firmware pengendali sudut kemudi (ESP32), node ROS 2 navig
 │   └── olahdata_ujistatis_transien/
 └── hardware/
     ├── mechanical/
-    ├── electrical/
+    └── electrical/
 ```
 
 ## Perangkat Keras
